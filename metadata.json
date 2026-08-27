@@ -1,0 +1,6 @@
+{
+  "name": "NEXA MUSIC",
+  "description": "A high-performance music streaming app optimized for Android background audio with Foreground MediaSession Service, Smart TVs, and web browsers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
